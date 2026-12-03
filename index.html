@@ -18,11 +18,7 @@
       --border: rgba(255,255,255,.09);
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       min-height: 100vh;
@@ -32,13 +28,8 @@
       display: flex;
     }
 
-    button, textarea, select {
-      font: inherit;
-    }
-
-    button {
-      cursor: pointer;
-    }
+    button, textarea, select { font: inherit; }
+    button { cursor: pointer; }
 
     .sidebar {
       width: 265px;
@@ -50,341 +41,170 @@
       gap: 20px;
     }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 8px;
-    }
+    .brand { display: flex; align-items: center; gap: 12px; padding: 8px; }
 
     .brand-icon {
-      width: 43px;
-      height: 43px;
-      display: grid;
-      place-items: center;
+      width: 43px; height: 43px; display: grid; place-items: center;
       border-radius: 14px;
       background: linear-gradient(145deg, #d6b56d, #86642e);
-      color: #17130b;
-      font-size: 24px;
+      color: #17130b; font-size: 24px;
     }
 
-    .brand h1 {
-      font-size: 21px;
-      letter-spacing: 2px;
-    }
+    .brand h1 { font-size: 21px; letter-spacing: 2px; }
 
     .brand small {
-      color: var(--muted);
-      display: block;
-      margin-top: 4px;
-      font-size: 10px;
+      color: var(--muted); display: block; margin-top: 4px; font-size: 10px;
     }
 
     .new-chat {
-      background: var(--panel2);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 13px;
-      border-radius: 10px;
-      text-align: left;
-      transition: .2s;
+      background: var(--panel2); border: 1px solid var(--border);
+      color: var(--text); padding: 13px; border-radius: 10px;
+      text-align: left; transition: .2s;
     }
 
-    .new-chat:hover {
-      border-color: var(--gold);
-    }
+    .new-chat:hover { border-color: var(--gold); }
 
     .sidebar-label {
-      color: var(--muted);
-      font-size: 11px;
-      letter-spacing: 1.5px;
-      padding: 0 8px;
+      color: var(--muted); font-size: 11px; letter-spacing: 1.5px; padding: 0 8px;
     }
 
     .topic {
-      color: var(--muted);
-      padding: 10px 12px;
-      border-radius: 8px;
-      font-size: 13px;
-      cursor: pointer;
-      transition: .2s;
+      color: var(--muted); padding: 10px 12px; border-radius: 8px;
+      font-size: 13px; cursor: pointer; transition: .2s;
     }
 
-    .topic:hover {
-      background: var(--panel2);
-      color: var(--gold);
-    }
+    .topic:hover { background: var(--panel2); color: var(--gold); }
 
     .sidebar-footer {
-      margin-top: auto;
-      border-top: 1px solid var(--border);
-      padding: 16px 8px 0;
-      color: var(--muted);
-      font-size: 12px;
-      line-height: 1.7;
+      margin-top: auto; border-top: 1px solid var(--border);
+      padding: 16px 8px 0; color: var(--muted); font-size: 12px; line-height: 1.7;
     }
 
     .main {
-      flex: 1;
-      min-width: 0;
-      display: flex;
-      flex-direction: column;
-      min-height: 100vh;
+      flex: 1; min-width: 0; display: flex;
+      flex-direction: column; min-height: 100vh;
     }
 
     .topbar {
-      height: 65px;
-      padding: 0 28px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+      height: 65px; padding: 0 28px; border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
     }
 
-    .topbar-title {
-      font-size: 14px;
-      color: var(--muted);
-    }
+    .topbar-title { font-size: 14px; color: var(--muted); }
 
     .language {
-      background: var(--panel);
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 9px 12px;
-      border-radius: 8px;
-      outline: none;
+      background: var(--panel); color: var(--text);
+      border: 1px solid var(--border); padding: 9px 12px;
+      border-radius: 8px; outline: none;
     }
 
     .chat-area {
-      flex: 1;
-      width: 100%;
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 35px 24px;
-      display: flex;
-      flex-direction: column;
+      flex: 1; width: 100%; max-width: 900px; margin: 0 auto;
+      padding: 35px 24px; display: flex; flex-direction: column;
     }
 
-    .welcome {
-      text-align: center;
-      margin: auto 0;
-      padding: 30px 0;
-    }
+    .welcome { text-align: center; margin: auto 0; padding: 30px 0; }
 
     .welcome-symbol {
-      width: 75px;
-      height: 75px;
-      margin: 0 auto 23px;
-      border-radius: 50%;
-      border: 1px solid rgba(214,181,109,.5);
-      display: grid;
-      place-items: center;
-      color: var(--gold);
-      font-size: 37px;
+      width: 75px; height: 75px; margin: 0 auto 23px;
+      border-radius: 50%; border: 1px solid rgba(214,181,109,.5);
+      display: grid; place-items: center; color: var(--gold); font-size: 37px;
       box-shadow: 0 0 35px rgba(214,181,109,.08);
     }
 
     .welcome h2 {
-      font-family: Georgia, serif;
-      font-size: clamp(27px, 5vw, 39px);
-      font-weight: 400;
-      margin-bottom: 13px;
+      font-family: Georgia, serif; font-size: clamp(27px, 5vw, 39px);
+      font-weight: 400; margin-bottom: 13px;
     }
 
-    .welcome h2 span {
-      color: var(--gold);
-    }
+    .welcome h2 span { color: var(--gold); }
 
     .welcome p {
-      color: var(--muted);
-      line-height: 1.8;
-      font-size: 14px;
-      max-width: 530px;
-      margin: auto;
+      color: var(--muted); line-height: 1.8; font-size: 14px;
+      max-width: 530px; margin: auto;
     }
 
     .suggestions {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      max-width: 620px;
-      margin: 35px auto 0;
+      display: grid; grid-template-columns: repeat(2, 1fr);
+      gap: 12px; max-width: 620px; margin: 35px auto 0;
     }
 
     .suggestion {
-      background: var(--panel);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      text-align: left;
-      padding: 16px;
-      line-height: 1.5;
-      transition: .2s;
+      background: var(--panel); color: var(--text);
+      border: 1px solid var(--border); border-radius: 12px;
+      text-align: left; padding: 16px; line-height: 1.5; transition: .2s;
     }
 
-    .suggestion:hover {
-      border-color: var(--gold);
-      transform: translateY(-2px);
-    }
+    .suggestion:hover { border-color: var(--gold); transform: translateY(-2px); }
 
     .suggestion strong {
-      display: block;
-      color: var(--gold);
-      margin-bottom: 5px;
-      font-size: 13px;
+      display: block; color: var(--gold); margin-bottom: 5px; font-size: 13px;
     }
 
-    .suggestion small {
-      color: var(--muted);
-      font-size: 12px;
-    }
+    .suggestion small { color: var(--muted); font-size: 12px; }
 
-    .messages {
-      display: none;
-      flex-direction: column;
-      gap: 22px;
-      padding-bottom: 25px;
-    }
+    .messages { display: none; flex-direction: column; gap: 22px; padding-bottom: 25px; }
 
     .message {
-      display: flex;
-      gap: 12px;
-      line-height: 1.8;
-      white-space: pre-wrap;
-      overflow-wrap: anywhere;
+      display: flex; gap: 12px; line-height: 1.8;
+      white-space: pre-wrap; overflow-wrap: anywhere;
     }
 
     .avatar {
-      flex-shrink: 0;
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      display: grid;
-      place-items: center;
-      background: var(--panel2);
-      color: var(--gold);
+      flex-shrink: 0; width: 34px; height: 34px;
+      border-radius: 10px; display: grid; place-items: center;
+      background: var(--panel2); color: var(--gold);
     }
 
-    .message-content {
-      padding-top: 5px;
-      font-size: 14px;
-    }
+    .message-content { padding-top: 5px; font-size: 14px; }
+    .message.user .avatar { color: white; }
+    .message.user .message-content { color: #e5e5e5; }
 
-    .message.user .avatar {
-      color: white;
-    }
-
-    .message.user .message-content {
-      color: #e5e5e5;
-    }
-
-    .composer-wrap {
-      width: 100%;
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 15px 20px 22px;
-    }
+    .composer-wrap { width: 100%; max-width: 760px; margin: 0 auto; padding: 15px 20px 22px; }
 
     .composer {
-      display: flex;
-      align-items: flex-end;
-      gap: 10px;
-      background: var(--panel);
-      border: 1px solid rgba(214,181,109,.25);
-      border-radius: 16px;
-      padding: 12px;
-      transition: .2s;
+      display: flex; align-items: flex-end; gap: 10px;
+      background: var(--panel); border: 1px solid rgba(214,181,109,.25);
+      border-radius: 16px; padding: 12px; transition: .2s;
     }
 
-    .composer:focus-within {
-      border-color: var(--gold);
-    }
+    .composer:focus-within { border-color: var(--gold); }
 
     textarea {
-      flex: 1;
-      min-width: 0;
-      resize: none;
-      background: transparent;
-      border: none;
-      outline: none;
-      color: var(--text);
-      max-height: 150px;
-      min-height: 28px;
-      padding: 5px;
-      line-height: 1.6;
+      flex: 1; min-width: 0; resize: none; background: transparent;
+      border: none; outline: none; color: var(--text);
+      max-height: 150px; min-height: 28px; padding: 5px; line-height: 1.6;
     }
 
-    textarea::placeholder {
-      color: #858b99;
-    }
+    textarea::placeholder { color: #858b99; }
 
     .send-button {
-      width: 38px;
-      height: 38px;
-      border: none;
-      border-radius: 10px;
-      background: var(--gold);
-      color: #15120c;
-      font-size: 18px;
-      font-weight: bold;
+      width: 38px; height: 38px; border: none; border-radius: 10px;
+      background: var(--gold); color: #15120c; font-size: 18px; font-weight: bold;
     }
 
-    .send-button:disabled {
-      opacity: .5;
-      cursor: not-allowed;
-    }
+    .send-button:disabled { opacity: .5; cursor: not-allowed; }
 
     .disclaimer {
-      text-align: center;
-      color: #777e8c;
-      font-size: 10px;
-      margin-top: 12px;
-      line-height: 1.6;
+      text-align: center; color: #777e8c; font-size: 10px;
+      margin-top: 12px; line-height: 1.6;
     }
 
-    .mobile-brand {
-      display: none;
-    }
+    .mobile-brand { display: none; }
 
     @media(max-width: 700px) {
-      .sidebar {
-        display: none;
-      }
-
-      .topbar {
-        height: 58px;
-        padding: 0 15px;
-      }
-
-      .mobile-brand {
-        display: block;
-        color: var(--gold);
-        font-weight: bold;
-        letter-spacing: 2px;
-      }
-
-      .chat-area {
-        padding: 20px 14px;
-      }
-
-      .suggestions {
-        grid-template-columns: 1fr;
-        margin-top: 25px;
-      }
-
-      .welcome {
-        margin: auto 0;
-      }
-
-      .composer-wrap {
-        padding: 12px 12px 18px;
-      }
+      .sidebar { display: none; }
+      .topbar { height: 58px; padding: 0 15px; }
+      .mobile-brand { display: block; color: var(--gold); font-weight: bold; letter-spacing: 2px; }
+      .chat-area { padding: 20px 14px; }
+      .suggestions { grid-template-columns: 1fr; margin-top: 25px; }
+      .welcome { margin: auto 0; }
+      .composer-wrap { padding: 12px 12px 18px; }
     }
   </style>
 </head>
 
 <body>
-
   <aside class="sidebar">
     <div class="brand">
       <div class="brand-icon">☾</div>
@@ -394,27 +214,14 @@
       </div>
     </div>
 
-    <button class="new-chat" onclick="newChat()">
-      ＋ Yeni sohbet
-    </button>
+    <button class="new-chat" onclick="newChat()">＋ Yeni sohbet</button>
 
     <div class="sidebar-label">SOHBET KONULARI</div>
-
-    <div class="topic" onclick="askTopic('Tasavvuf nedir?')">
-      ✧ Tasavvuf
-    </div>
-    <div class="topic" onclick="askTopic('İslam ahlakının temel ilkeleri nelerdir?')">
-      ✧ İslam ahlakı
-    </div>
-    <div class="topic" onclick="askTopic('Mevlânâ düşüncesini anlatır mısın?')">
-      ✧ Âlimler ve mutasavvıflar
-    </div>
-    <div class="topic" onclick="askTopic('Osmanlı Türkçesi hakkında bilgi verir misin?')">
-      ✧ Osmanlı kültürü
-    </div>
-    <div class="topic" onclick="askTopic('Tasavvuf edebiyatının önemli şairleri kimlerdir?')">
-      ✧ Edebiyat ve şiir
-    </div>
+    <div class="topic" onclick="askTopic('Tasavvuf nedir?')">✧ Tasavvuf</div>
+    <div class="topic" onclick="askTopic('İslam ahlakının temel ilkeleri nelerdir?')">✧ İslam ahlakı</div>
+    <div class="topic" onclick="askTopic('Mevlânâ düşüncesini anlatır mısın?')">✧ Âlimler ve mutasavvıflar</div>
+    <div class="topic" onclick="askTopic('Osmanlı Türkçesi hakkında bilgi verir misin?')">✧ Osmanlı kültürü</div>
+    <div class="topic" onclick="askTopic('Tasavvuf edebiyatının önemli şairleri kimlerdir?')">✧ Edebiyat ve şiir</div>
 
     <div class="sidebar-footer">
       SIRÂC AI<br>
@@ -423,11 +230,9 @@
   </aside>
 
   <main class="main">
-
     <header class="topbar">
       <div class="mobile-brand">☾ SIRÂC AI</div>
       <div class="topbar-title">İlim ve hikmet sohbeti</div>
-
       <select class="language" id="language">
         <option value="tr">Türkçe</option>
         <option value="en">English</option>
@@ -436,12 +241,9 @@
     </header>
 
     <section class="chat-area">
-
       <div class="welcome" id="welcome">
         <div class="welcome-symbol">☾</div>
-
         <h2>Selâmün aleyküm, <span>hoş geldin.</span></h2>
-
         <p>
           SIRÂC AI ile ilim, tasavvuf, İslam ahlakı,
           tarih ve edebiyat üzerine bir sohbet yolculuğuna çık.
@@ -449,50 +251,32 @@
         </p>
 
         <div class="suggestions">
-
-          <button class="suggestion"
-            onclick="askTopic('Tasavvuf nedir ve amacı nedir?')">
+          <button class="suggestion" onclick="askTopic('Tasavvuf nedir ve amacı nedir?')">
             <strong>✧ Tasavvuf</strong>
             <small>Tasavvufun anlamını ve temel kavramlarını öğren.</small>
           </button>
-
-          <button class="suggestion"
-            onclick="askTopic('İslam ahlakında güzel davranışların önemi nedir?')">
+          <button class="suggestion" onclick="askTopic('İslam ahlakında güzel davranışların önemi nedir?')">
             <strong>✧ Güzel ahlak</strong>
             <small>Güzel ahlakın günlük hayattaki yerini konuş.</small>
           </button>
-
-          <button class="suggestion"
-            onclick="askTopic('Mevlânâ Celâleddîn-i Rûmî kimdir?')">
+          <button class="suggestion" onclick="askTopic('Mevlânâ Celâleddîn-i Rûmî kimdir?')">
             <strong>✧ Âlimler ve mutasavvıflar</strong>
             <small>İlim ve irfan ehlinin hayatlarını keşfet.</small>
           </button>
-
-          <button class="suggestion"
-            onclick="askTopic('Osmanlı Türkçesi öğrenmeye nasıl başlayabilirim?')">
+          <button class="suggestion" onclick="askTopic('Osmanlı Türkçesi öğrenmeye nasıl başlayabilirim?')">
             <strong>✧ Osmanlı kültürü</strong>
             <small>Osmanlı dili ve kültürüne giriş yap.</small>
           </button>
-
         </div>
       </div>
 
       <div class="messages" id="messages"></div>
-
     </section>
 
     <div class="composer-wrap">
       <form class="composer" id="chatForm">
-        <textarea
-          id="messageInput"
-          rows="1"
-          placeholder="SIRÂC AI'ye bir soru sor..."
-          required
-        ></textarea>
-
-        <button class="send-button" id="sendButton" type="submit">
-          ↑
-        </button>
+        <textarea id="messageInput" rows="1" placeholder="SIRÂC AI'ye bir soru sor..." required></textarea>
+        <button class="send-button" id="sendButton" type="submit">↑</button>
       </form>
 
       <div class="disclaimer">
@@ -500,11 +284,13 @@
         Dinî konularda önemli bilgileri güvenilir kaynaklardan doğrulayınız.
       </div>
     </div>
-
   </main>
 
   <script>
     "use strict";
+
+    // SIRÂC AI Cloudflare Worker adresi
+    const API_URL = "https://sirac-ai-api.zeydal-dev.workers.dev/";
 
     const form = document.getElementById("chatForm");
     const input = document.getElementById("messageInput");
@@ -537,9 +323,7 @@
       wrapper.appendChild(content);
       messages.appendChild(wrapper);
 
-      messages.scrollTop = messages.scrollHeight;
       wrapper.scrollIntoView({ behavior: "smooth", block: "end" });
-
       return wrapper;
     }
 
@@ -570,32 +354,50 @@
       const typing = showTyping();
 
       try {
-        // API bağlantısı henüz kurulmadı.
-        // Backend hazır olduğunda burası güvenli API isteğiyle değiştirilecek.
+        const response = await fetch(API_URL, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({
+            message: message,
+            history: conversationHistory.slice(-12),
+            language: language.value
+          })
+        });
 
-        await new Promise(resolve => setTimeout(resolve, 500));
+        const data = await response.json();
+
+        if (!response.ok || !data.success) {
+          throw new Error(data.error || "Sunucu yanıt vermedi.");
+        }
+
+        if (typeof data.reply !== "string" || !data.reply.trim()) {
+          throw new Error("Yapay zekâ boş yanıt döndürdü.");
+        }
 
         typing.remove();
-
-        const reply =
-          "SIRÂC AI'nin sohbet altyapısı henüz kurulmadı.\n\n" +
-          "Şu anda arayüz hazır. Bir sonraki aşamada yapay zekâ API bağlantısını " +
-          "kurarak sorularına gerçek yanıtlar vermesini sağlayacağız.";
-
-        addMessage("assistant", reply);
+        addMessage("assistant", data.reply);
 
         conversationHistory.push({
           role: "assistant",
-          content: reply
+          content: data.reply
         });
 
       } catch (error) {
         typing.remove();
-        addMessage(
-          "assistant",
-          "Bir hata oluştu. Lütfen tekrar deneyiniz."
-        );
-        console.error(error);
+        console.error("SIRÂC AI bağlantı hatası:", error);
+
+        let errorMessage = "SIRÂC AI şu anda yanıt veremiyor. Lütfen tekrar deneyiniz.";
+
+        if (error instanceof TypeError) {
+          errorMessage =
+            "Sunucuya bağlanılamadı. Worker adresini, Cloudflare dağıtımını ve CORS ayarlarını kontrol ediniz.";
+        } else if (error.message) {
+          errorMessage = "Bağlantı hatası: " + error.message;
+        }
+
+        addMessage("assistant", errorMessage);
       } finally {
         isWaiting = false;
         sendButton.disabled = false;
@@ -625,6 +427,8 @@
     }
 
     function newChat() {
+      if (isWaiting) return;
+
       conversationHistory = [];
       messages.innerHTML = "";
       messages.style.display = "none";
@@ -635,7 +439,5 @@
 
     console.log("SIRÂC AI arayüzü hazır.");
   </script>
-
 </body>
 </html>
-
